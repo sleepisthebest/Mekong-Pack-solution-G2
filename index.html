@@ -5,31 +5,37 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mekong-Pack-Solution</title>
     <link rel="stylesheet" href="style.css">
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
       
- <header class="header">
+    <header class="header">
 
         <div class="logo-text">
 
             <div class="box-logo"></div>
 
-            <div class="box-text">
+            <div class="box-text"> 
 
-                <span class="Mekong-Pack">
-                    <h3> Mekong Pack </h3>
-                </span>
+                <span class="Mekong-Pack"> <h3> Mekong Pack </h3> </span>
                 <span> Solution </span>
 
             </div>
-
+            
         </div>
+
+        <button type="button" class="hamburger">
+
+            <span class="line-nav"></span>
+            <span class="line-nav"></span>
+            <span class="line-nav"></span>
+
+        </button>
 
         <div class="nav">
 
-            <a href="index.html" class="active"> Home </a>
+            <a href="" class="active"> Home </a>
 
             <a href="about.html"> About </a>
 
@@ -40,6 +46,15 @@
         </div>
 
     </header>
+
+    <script>
+
+        document.querySelector('.hamburger').onclick = function() {
+        this.classList.toggle('active');
+        document.querySelector('.nav').classList.toggle('active');
+        };
+            
+    </script>
 
     <Hero class="section-1">
 
@@ -73,13 +88,21 @@
 
             <div class="Button-group">
 
-                <a href="product.html"> <button class="active">
-                        Product enquiry
-                    </button> </a>
+                <a href="product.html"> 
 
-                <a href="contact.html"><button>
+                    <button class="active">
+                        Product enquiry
+                    </button> 
+
+                </a>
+
+                <a href="contact.html">
+
+                    <button>
                         Partnership
-                    </button></a>
+                    </button>
+
+                </a>
 
             </div>
 
@@ -87,7 +110,7 @@
 
         </div>
 
-        <div class="Icon-box"> </div>
+        <div class="Icon-box">  </div>
 
     </Hero>
 
@@ -527,4 +550,5 @@
 
     
 </body>
+
 </html>

@@ -2,17 +2,18 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    gap: 0;
+    font-family: 'Poppins', sans-serif;
 }
-
-body {
-    font-family: 'Inter', sans-serif;
-}
-
 a {
     text-decoration: none;
+    display: inline-block;
 }
-
+Hero, section2, section3, section4, card, Icon {
+    display: block;
+}
+a button {
+    pointer-events: none;
+}
 .header {
     display: flex;
     width: 100%;
@@ -21,21 +22,20 @@ a {
     justify-content: space-between;
     align-items: center;
     padding: 0px 120px;
-    position: sticky;
-    z-index: 9999;
-    top: 0;
+    position: relative;
 }
 
 .logo-text {
     display: flex;
-    width: 250px;
+    width: auto;
     height: 70px;
-    gap: 5px;
+    gap: 10px;
+    align-items: center;
 }
 
 .box-logo {
-    width: 70px;
-    height: 70px;
+    width: 60px;
+    height: 60px;
     background-image: url(/Images/Logo.png);
     background-position: center;
     background-repeat: no-repeat;
@@ -44,27 +44,21 @@ a {
 
 .box-text {
     display: flex;
-    width: 200px;
-    height: 70px;
-    color: white;
+    color: #EAF2ED;
     flex-direction: column;
     justify-content: center;
     letter-spacing: 2px;
 }
 
-.Mekong-Pack {
-    font-family: 'Poppins';
+.Mekong-Pack h3 {
     font-size: 20px;
 }
 
 .nav {
     display: flex;
-    width: 500px;
-    height: 70px;
-    gap: 25px;
+    gap: 35px;
     font-family: 'Inter', sans-serif;
     font-size: 20px;
-    justify-content: space-between;
     align-items: center;
     letter-spacing: 2px;
 }
@@ -75,10 +69,72 @@ a {
 }
 
 .nav a.active {
-    border-bottom: 3px solid #64B5F6 !important;
+    border-bottom: 3px solid #64B5F6;
     font-weight: bold;
 }
 
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.hamburger .line-nav {
+    width: 100%;
+    height: 3px;
+    background-color: #EAF2ED;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.hamburger.active .line-nav:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.hamburger.active .line-nav:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active .line-nav:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: row !important;
+        align-items: center !important;
+        padding: 0px 20px;
+        justify-content: space-between !important;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: #0D47A1;
+        flex-direction: column;
+        padding: 20px 0;
+        gap: 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .nav.active {
+        display: flex;
+    }
+}
 .section-1 {
     display: flex;
     width: 100%;
@@ -351,7 +407,9 @@ a {
     font-family: 'Inter', sans-serif;
     font-size: 16px;
 }
-
+a {
+    text-decoration: none;
+}
 .last-button {
     display: flex;
     width: 180px;
@@ -510,148 +568,154 @@ a {
     .section-3,
     .section-4,
     .section-5,
-    .footer {
-        padding-left: 40px;
-        padding-right: 40px;
-    }
+    
+.footer {
 
-    .Box-text,
-    .text-st3,
-    .text-button,
-    .Icon-box {
-        width: 100%;
-        max-width: 100%;
-    }
+    padding-left: 40px;
+    padding-right: 40px;
+}
 
-    .Card-group,
-    .Three-Box {
-        flex-wrap: wrap;
-        height: auto;
-        gap: 20px;
-    }
+.Box-text,
+.text-st3,
+.text-button,
+.Icon-box {
 
-    .card {
-        width: calc(50% - 10px);
-        height: auto;
-    }
+    width: 100%;
+    max-width: 100%;
 
-    .Box,
-    .Box-st4 {
-        width: 100%;
-        height: auto;
-        padding: 25px 20px;
-    }
+}
 
-    .footer {
-        flex-wrap: wrap;
-        gap: 40px;
-        align-items: flex-start;
-    }
+.Card-group,
+.Three-Box {
 
-    .first-box,
-    .middle-box,
-    .last-box {
-        width: 100%;
-        height: auto;
-        border-right: none;
-        border-bottom: 2px solid #1976D2;
-        padding-bottom: 25px;
-    }
+    flex-wrap: wrap;
+    height: auto;
+    gap: 20px;
 
-    .last-box {
-        border-bottom: none;
-        padding-bottom: 0;
-    }
+}
+
+.card {
+    width: calc(50% - 10px);
+    height: auto;
+}
+
+.Box,
+.Box-st4 {
+    width: 100%;
+    height: auto;
+    padding: 25px 20px;
+}
+
+.footer {
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.first-box,
+.middle-box,
+.last-box {
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 2px solid #1976D2;
+    padding-bottom: 25px;
+}
+
+.last-box {
+    border-bottom: none;
+    padding-bottom: 0;
+}
 }
 
 @media screen and (max-width: 768px) {
-    .header {
-        height: auto;
-        flex-direction: column;
-        padding: 15px 20px;
-        gap: 10px;
-    }
+.header {
+    height: auto;
+    flex-direction: column;
+    padding: 15px 20px;
+    gap: 10px;
+}
 
-    .logo-text,
-    .box-text {
-        width: auto;
-        height: auto;
-        align-items: center;
-    }
+.logo-text,
+.box-text {
+    width: auto;
+    height: auto;
+    align-items: center;
+}
 
-    .box-logo {
-        width: 50px;
-        height: 50px;
-    }
+.box-logo {
+    width: 50px;
+    height: 50px;
+}
 
-    .Mekong-Pack {
-        font-size: 18px;
-    }
+.Mekong-Pack {
+    font-size: 18px;
+}
 
-    .nav {
-        width: 100%;
-        height: auto;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 16px;
-        font-size: 16px;
-        letter-spacing: 1px;
-    }
+.nav {
+    width: 100%;
+    height: auto;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
 
-    .section-1,
-    .section-2,
-    .section-3,
-    .section-4,
-    .section-5,
-    .footer {
-        padding: 35px 20px;
-    }
+.section-1,
+.section-2,
+.section-3,
+.section-4,
+.section-5,
+.footer {
+    padding: 35px 20px;
+}
 
-    .section-1 {
-flex-direction: column;
-gap: 30px;
+.section-1 {
+    flex-direction: column;
+    gap: 30px;
 }
 .title,
 .Box h2,
 .title-ft {
-font-size: 20px;
+    font-size: 20px;
 }
 .subtitle {
-font-size: 15px;
+    font-size: 15px;
 }
 .Button-group {
-flex-wrap: wrap;
+    flex-wrap: wrap;
 }
 .Button-group button {
-width: 140px;
-height: 40px;
-font-size: 12px;
+    width: 140px;
+    height: 40px;
+    font-size: 12px;
 }
 .Icon-box {
-width: 100%;
-height: 250px;
+    width: 100%;
+    height: 250px;
 }
 .card {
-width: 100%;
+    width: 100%;
 }
 .text-card {
-height: auto;
-margin-bottom: 10px;
+    height: auto;
+    margin-bottom: 10px;
 }
 .Box {
-align-items: flex-start;
-text-align: left;
+    align-items: flex-start;
+    text-align: left;
 }
 .subtitle-ft {
-font-size: 16px;
+    font-size: 16px;
 }
 .last-icon-text {
-height: auto;
-align-items: center;
+    height: auto;
+    align-items: center;
 }
 .last-icon-text i {
-width: 50px;
-height: auto;
-font-size: 45px;
+    width: 50px;
+    height: auto;
+    font-size: 45px;
 }
 }
