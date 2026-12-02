@@ -25,38 +25,30 @@
             
         </div>
 
-        <button type="button" class="hamburger">
+        <input type="checkbox" id="menu-toggle" hidden>
 
-            <span class="line-nav"></span>
-            <span class="line-nav"></span>
-            <span class="line-nav"></span>
+        <label for="menu-toggle" class="hamburger-btn">
 
-        </button>
+        <i class="fa-solid fa-bars"></i>
+
+        </label>
+
 
         <div class="nav">
 
-            <a href="" class="active"> Home </a>
+            <a href="#home" class="active"> Home </a>
 
-            <a href="about.html"> About </a>
+            <a href="#about"> About </a>
 
-            <a href="product.html"> Product </a>
+            <a href="#product"> Product </a>
 
-            <a href="contact.html"> Contact </a>
+            <a href="#contact"> Contact </a>
 
         </div>
 
     </header>
 
-    <script>
-
-        document.querySelector('.hamburger').onclick = function() {
-        this.classList.toggle('active');
-        document.querySelector('.nav').classList.toggle('active');
-        };
-            
-    </script>
-
-    <Hero class="section-1">
+    <section class="section-1" id="home">
 
         <div class="text-button">
 
@@ -88,7 +80,7 @@
 
             <div class="Button-group">
 
-                <a href="product.html"> 
+                <a href="#product"> 
 
                     <button class="active">
                         Product enquiry
@@ -96,7 +88,7 @@
 
                 </a>
 
-                <a href="contact.html">
+                <a href="#contact">
 
                     <button>
                         Partnership
@@ -112,229 +104,815 @@
 
         <div class="Icon-box">  </div>
 
-    </Hero>
+    </section>
 
-    <section2 class="section-2">
+    <section class="section-2" id="about">
 
-        <div class="Box-text">
+        <div class="box-left">
 
-            <span class="subtitle">
+            <p>
 
-                PACKAGING CATEGORIES
+                ABOUT MEKONG PACK SOLUTIONS
 
-            </span>
+            </p>
 
-            <span class="title">
+            <div class="small-line"> </div>
 
-                <h2> Find a starting point for your business </h2>
+            <h2>
 
-            </span>
+                Everything your<br>
+                business needs to
+                pack better
 
-
-            <span class="subtitle">
-
-                Explore the range, then ask us about the options that suit your needs.
-
-            </span>
+            </h2>
 
         </div>
 
+        <div class="box-right">
+
+            <p>
+
+                Mekong Pack Solutions is a packaging supply
+                business in Cambodia, serving shops and
+                businesses, especially in Phnom Penh,
+                since 2018.
+
+            </p>
+
+            <a href="#contact">
+
+                Let's talk packaging. <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
         </div>
 
+    </section>
+
+<input type="radio" name="category" id="all" checked hidden>
+<input type="radio" name="category" id="pallet" hidden>
+<input type="radio" name="category" id="box" hidden>
+<input type="radio" name="category" id="protective" hidden>
+<input type="radio" name="category" id="strapping" hidden>
 
 
-        <div class="Card-group">
+       <section class="categories-section" id="product">
 
-            <card class="card">
+            <h2>Browse by category</h2>
 
-                <Icon class="Icon-card">
-                    <img src="/Images/icon1.png">
-                </Icon>
+            <div class="category-bar">
 
-                <div class="text-card">
+                <div class="category-grid">
 
-                    <span class="first-card"> Box </span>
+                    <label for="all" class="category-btn">
 
-                    <h2 class="name-card"> Corrugated Boxes </h2>
+                        All Products
 
-                    <span class="span-card"> Strong durable and varsatile Packaging for industrial and commercial use. </span>
+                    </label>
+
+                    <label for="pallet" class="category-btn">
+
+                        Pallet Packaging
+
+                    </label>
+
+                    <label for="box" class="category-btn">
+
+                        Corrugated Boxes
+
+                    </label>
+
+                    <label for="protective" class="category-btn">
+
+                        Protective Packaging
+
+                    </label>
+
+                    <label for="strapping" class="category-btn">
+
+                        Strapping & Stretch Film
+
+                    </label>
+
+                </div>
+
+                <div class="search-box">
+
+                    <input type="text" id="searchInput" placeholder="Search products...">
+
+                    <button type="button" id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="section-3">
+
+            <div class="Box-text">
+
+                <span class="subtitle">
+
+                    PACKAGING CATEGORIES
+
+                </span>
+
+                <span class="title">
+
+                    <h2>Find a starting point for your business</h2>
+
+                </span>
+
+                <span class="subtitle">
+
+                    Explore the range, then ask us about the options that suit your needs.
+
+                </span>
+
+            </div>
+
+            <div class="Card-group pallet-group">
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677630_w.jpg" alt="Pallet Packaging">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Pallet Packaging</p>
+                        <h2 class="name-card"> Edge-Protected Pallet </h2>
+
+                        <span class="span-card">
+                         Reinforced with corner boards and strapping for maximum shipping stability.
+
+                        </span>
+
+                    </div>
+
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
 
                 </div>
 
 
-                <a href="contact.html">
+                <div class="card">
 
-                    <button class="button-card">
+                    <div class="Icon-card">
 
-                        <p> Ask about this product </p>
+                        <img src="/Images/photo_6068857779767677631_w.jpg" alt="Pallet Packaging">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Pallet Packaging</p>
+                        <h2 class="name-card">Plastic Pallet Pack </h2>
+
+                         <span class="span-card">
+
+                           Uniformly stacked, stretch-wrapped boxes on a durable plastic pallet.
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677632_w.jpg" alt="Pallet Packaging">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Pallet Packaging</p>
+                        <h2 class="name-card">Tiered Pallet Load</h2>
+                        <span class="span-card">
+
+                            SeCustom stepped stacking designed for optimal weight distribution and mixed cargo.
+                        </span>
+
+                    </div>
+
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677633_w.jpg" alt="Pallet Packaging">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Pallet Packaging</p>
+                        <h2 class="name-card"> Stretch-Wrapped Pallet</h2>
+
+                        <span class="span-card">
+
+                          Durable, open regular slotted container (RSC) box ready for packing.
+
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+                </div>
+
+
+            <div class="Card-group box-group">
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677639_w.jpg" alt="Corrugated Boxes">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Corrugated Boxes</p>
+                        <h2 class="name-card"> Assorted Box Set</h2>
+
+                        <span class="span-card">
+
+                         Various sizes of strong corrugated boxes for versatile packaging.
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677640_w.jpg" alt="Corrugated Boxes">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Corrugated Boxes</p>
+                         <h2 class="name-card"> Open Box & Pads</h2>
+
+
+                           Assembled corrugated box paired with protective flat corrugated sheets.
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677641_w.jpg" alt="Corrugated Boxes">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Corrugated Boxes</p>
+                        <h2 class="name-card"> Stacked Sheets & Pads</h2>
+
+                        <span class="span-card">
+
+                            Bundles of flat corrugated sheets and pads stored for easy access.
+
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677642_w.jpg" alt="Corrugated Boxes">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Corrugated Boxes</p>
+                        <h2 class="name-card"> Single Standard Box</h2>
+
+                        <span class="span-card">
+
+                           Durable, open regular slotted container (RSC) box ready for packing.
+
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="Card-group protective-group">
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677647_w.jpg" alt="Protective Packaging">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Protective Packaging</p>
+                        <h2 class="name-card">Inflatable Air Column Roll</h2>
+
+                        <span class="span-card">
+
+                           Inflatable protective tubes designed to cushion and absorb impact for fragile items.
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677648_w.jpg" alt="Protective Packaging">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Protective Packaging</p>
+                        <h2 class="name-card">Sterilization Pouches Rolls</h2>
+
+                        <span class="span-card">
+
+                          Continuous roll of air-filled columns offering lightweight, shock-absorbing protection.
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677649_x.jpg" alt="Protective Packaging">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Protective Packaging</p>
+                        <h2 class="name-card">Air Bubble Cushioning Film</h2>
+                         
+                        <span class="span-card">
+
+                           
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677650_w.jpg" alt="Protective Packaging">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Protective Packaging</p>
+                        <h2 class="name-card">Bubble Wrap Roll</h2>
+
+                        <span class="span-card">
+
+                        Classic flexible cushioning wrap with air bubbles to safeguard delicate products during shipping.
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="Card-group strapping-group">
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677655_w.jpg" alt="Strapping and Stretch Film">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Strapping and Stretch Film</p>
+                        <h2 class="name-card">Stretch Film Rolls (Clear & Black)</h2>
+
+                        <span class="span-card">
+                           Heavy-duty shrink wrap rolls for securing and concealing pallet loads during transit.
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677656_w.jpg" alt="Strapping and Stretch Film">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Strapping and Stretch Film</p>
+                        <h2 class="name-card">Manual Strapping Tensioner</h2>
+
+                        <span class="span-card">
+
+                      Hand-operated tool designed to tightly pull and secure plastic strapping around packages.
+
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677657_w.jpg" alt="Strapping and Stretch Film">
+
+                    </div>
+
+                    <div class="text-card">
+
+                        <p class="p-for-card">Strapping and Stretch Film</p>
+                        <h2 class="name-card">Polypropylene (PP) Strapping Rolls</h2>
+
+                        <span class="span-card">
+
+                           Durable, high-tensile plastic bands in multiple colors for bundling and heavy-duty box reinforcement.
+
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="Icon-card">
+
+                        <img src="/Images/photo_6068857779767677658_w.jpg" alt="Strapping and Stretch Film">
+
+                    </div><div class="text-card">
+
+                        <p class="p-for-card">Strapping and Stretch Film</p>
+                        <h2 class="name-card"> Stretch Film Dispenser & Rolls</h2>
+
+                        <span class="span-card">
+
+                          Ergonomic hand dispenser paired with stretch film rolls for fast, effortless pallet wrapping.
+                        </span>
+
+                    </div>
+
+                    <a href="#contact">
+
+                        <button class="button-card">Ask about this product</button>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="contact-section" id="contact">
+
+        <div class="contact-container">
+
+            <div class="form-area">
+
+                <h1>
+                    Send an enquiry
+                </h1>
+
+                <p class="intro-text">
+                    Fields marked “required” must be completed.
+                </p>
+
+                <div class="form-group">
+
+                    <label>
+                        Enquiry type
+                    </label>
+
+                    <div class="enquiry-buttons">
+
+                        <button class="active">
+                            Product enquiry
+                        </button>
+
+                        <button>
+                            Partnership
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label>
+                            Your name
+                        </label>
+
+                        <input
+                            type="text"
+                            placeholder="Enter your name"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            placeholder="Enter your email"
+                        >
+
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label>
+                            Company / Organisation
+                        </label>
+
+                        <input
+                            type="text"
+                            placeholder="Enter company name"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Phone
+                        </label>
+
+                        <input
+                            type="text"
+                            placeholder="Enter phone number"
+                        >
+
+                    </div>
+
+                </div>
+
+                <div class="form-group message-group">
+
+                    <label>
+                        Message
+                    </label>
+
+                    <textarea
+                        placeholder="Tell us what you need, pack sizes, quantities, and intended use."
+                    ></textarea>
+
+                </div>
+
+
+                <p class="privacy-text">
+                    Your details will only be used to respond to your enquiry.
+                </p>
+
+                <a href="">
+
+                    <button class="send-button">
+
+                        Send enquiry
 
                     </button>
 
                 </a>
 
-            </card>
-
-            <card class="card">
-
-                <Icon class="Icon-card">
-                    <img src="/Images/icon2.png">
-                </Icon>
-
-                <div class="text-card">
-
-                    <span class="first-card"> Pallet </span>
-
-                    <h2 class="name-card"> Pallet Packaging </h2>
-
-                    <span class="span-card"> Secure and stable pallet solutions for heavy-duty shipping. </span>
-
-                </div>
-
-
-                <a href="contact.html">
-
-                    <button class="button-card">
-
-                        <p> Ask about this product </p>
-
-                    </button>
-
-                </a>
-
-            </card>
-
-            <card class="card">
-
-                <Icon class="Icon-card">
-                    <img src="/Images/icon3.jpg">
-                </Icon>
-
-                <div class="text-card">
-
-                    <span class="first-card"> Protective </span>
-
-                    <h2 class="name-card"> Protective Packaging </h2>
-
-                    <span class="span-card"> Safeguard your products with high-quality protective materials. </span>
-
-                </div>
-
-
-                <a href="contact.html">
-
-                    <button class="button-card">
-
-                        <p> Ask about this product </p>
-
-                    </button>
-
-                </a>
-
-            </card>
-
-            <card class="card">
-
-                <Icon class="Icon-card">
-                    <img src="/Images/icon4.jpg">
-                </Icon>
-
-                <div class="text-card">
-
-                    <span class="first-card"> Strapping </span>
-
-                    <h2 class="name-card"> Strapping & Stretch Film </h2>
-
-                    <span class="span-card"> Keep your loads secure with reliable strapping and stretch film. </span>
-
-                </div>
-
-
-                <a href="contact.html">
-
-                    <button class="button-card">
-
-                        <p> Ask about this product </p>
-
-                    </button>
-
-                </a>
-
-            </card>
-
-        </div>
-
-    </section2>
-
-    <section3 class="section-3">
-
-        <div class="text-st3">
-
-            <h2> Built around real packaging needs </h2>
-
-        </div>
-
-        <div class="Three-Box">
-
-            <div class="Box">
-
-                <h2> For everyday purchases </h2>
-
-                <div class="text-inbox">
-
-                    <p class="subtitle">
-
-                        Retail customers looking for practical ways
-
-                    </p>
-
-                    <p class="sutitle">
-
-                        to carry, pack or protect items.
-
-                    </p>
-
-                </div>
-
             </div>
 
-            <div class="Box">
+            <div class="info-area">
 
-                <h2> For growing businesses </h2>
+                <div class="info-card">
 
-                <div class="text-inbox">
+                    <div class="leaf leaf-one"></div>
+                    <div class="leaf leaf-two"></div>
 
-                    <p class="subtitle">
 
-                        Shops and SMEs planning packaging for
+                    <h2>
+                        Based in Phnom Penh
+                    </h2>
 
+                    <p>
+                        Mekong Pack Solutions<br>
+                        Phnom Penh, Cambodia
                     </p>
 
-                    <p class="sutitle">
 
-                        products, takeaway orders or dispatch.
+                    <h3>
+                        Current available to add
+                    </h3>
 
-                    </p>
+                    <ul>
 
-                </div>
+                        <li>
+                            Flexible packaging needs
+                        </li>
 
-            </div>
+                        <li>
+                            Different sizes and materials
+                        </li>
 
-            <div class="Box">
+                        <li>
+                            Custom packaging options
+                        </li>
 
-                <h2> For future partnerships </h2>
+                        <li>
+                            Business partnership
+                        </li>
 
-                <div class="text-inbox">
+                    </ul>
 
-                    <p class="subtitle">
 
-                        Suppliers and business partners interested
+                    <h3>
+                        Help us understand your needs
+                    </h3>
 
-                    </p>
+                    <ul>
 
-                    <p class="sutitle">
+                        <li>
+                            Packaging category
+                        </li>
 
-                        in a clear, practical conversation.
+                        <li>
+                            Item dimensions and weight
+                        </li>
 
+                        <li>
+                            Approximate quantity
+                        </li>
+
+                        <li>
+                            Delivery location
+                        </li>
+
+                    </ul>
+
+
+                    <p class="small-text">
+                        No setup is required — we will guide you
+                        through the process.
                     </p>
 
                 </div>
@@ -343,97 +921,7 @@
 
         </div>
 
-    </section3>
-
-    <section4 class="section-4">
-
-        <div class="text-st3">
-
-            <h2> A simple way to get started </h2>
-
-        </div>
-
-        <div class="Three-Box">
-
-            <div class="Box-st4">
-
-
-                    <h2> 01 </h2>
-
-
-                <h2 class="title"> Explore the range</h2>
-
-                <div class="text-inbox">
-
-                    <p class="subtitle">
-
-                        Start with a category that matches your use.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <div class="Box-st4">
-
-                <h2> 02 </h2>
-
-                <h2 class="title"> Share your requirements </h2>
-
-                <div class="text-inbox">
-
-                    <p class="subtitle">
-
-                        Tell us about the item, size and quantity needed.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <div class="Box-st4">
-
-                <h2> 03 </h2>
-
-                <h2 class="title"> Discuss the options </h2>
-
-                <div class="text-inbox">
-
-                    <p class="subtitle">
-
-                        Confirm materials, availability and next steps 
-
-                    </p>
-
-                    <p class="subtitle"> together. </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section4>
-
-    <section5 class="section-5">
-
-        <h2 class="title-st5"> Let's talk packaging. </h2>
-
-        <p class="subtitle-st5"> Have a product requirement or partnership idea? Start a conversation with Mekong Pack Solutions. </p>
-
-         <a href="contact.html">
-
-                    <button class="last-button">
-
-                        <p> Ask about this product </p>
-
-                    </button>
-                
-         </a>
-
-    </section5>
+    </section>
 
     <footer class="footer"> 
 
@@ -494,25 +982,25 @@
 
             <div class="line"></div>
 
-                <a href="index.html"> 
+                <a href="#home"> 
 
                    <h3 class="text-ft"> Home <i class="fa-solid fa-arrow-right"></i> </h3>
 
                 </a>
 
-                <a href="about.html"> 
+                <a href="#about"> 
 
                    <h3 class="text-ft"> About <i class="fa-solid fa-arrow-right"></i> </h3>
 
                 </a>
 
-                <a href="product.html"> 
+                <a href="#product"> 
 
                    <h3 class="text-ft"> Product <i class="fa-solid fa-arrow-right"></i> </h3>
 
                 </a>
 
-                <a href="contact.html"> 
+                <a href="#contact"> 
 
                    <h3 class="text-ft"> Contact <i class="fa-solid fa-arrow-right"></i> </h3>
 
@@ -546,9 +1034,104 @@
 
     </footer>
 
-    <div class="last-st"> © 2026 Mekong Pack Solution. All rights</div>
+    <div class="last-st"> © 2026 Mekong Pack Solution. All rights reserved. </div>
 
-    
+    <script>
+    const searchBox = document.querySelector('.search-box');
+    const input = document.getElementById('searchInput');
+    const btn = document.getElementById('searchBtn');
+    const cards = document.querySelectorAll('.card');
+    const groups = document.querySelectorAll('.Card-group');
+
+    const dropdown = document.createElement('div');
+    dropdown.className = 'search-suggestions';
+    searchBox.appendChild(dropdown);
+
+    const productNames = [...new Set([...cards].map(c => c.querySelector('.name-card').textContent.trim()))];
+
+    function filterCards(query) {
+        const words = query.toLowerCase().replace(/&/g, '').trim().split(/\s+/).filter(Boolean);
+        document.getElementById('all').checked = true;
+
+        cards.forEach(card => {
+            const text = card.textContent.toLowerCase().replace(/&/g, '');
+            const match = words.every(w => text.includes(w));
+            card.style.setProperty('display', match ? 'flex' : 'none', 'important');
+        });
+
+        groups.forEach(group => {
+            const hasCard = [...group.querySelectorAll('.card')].some(c => c.style.display !== 'none');
+            group.style.setProperty('display', hasCard ? 'flex' : 'none', 'important');
+        });
+    }
+
+    input.addEventListener('input', () => {
+        const val = input.value.trim();
+        filterCards(val);
+        dropdown.innerHTML = '';
+
+        if (!val) {
+            dropdown.style.display = 'none';
+            return;
+        }
+
+        const matches = productNames.filter(name => name.toLowerCase().includes(val.toLowerCase()));
+        if (matches.length > 0) {
+            matches.forEach(name => {
+                const item = document.createElement('div');
+                item.className = 'suggestion-item';
+                item.textContent = name;
+                item.onclick = () => {
+                    input.value = name;
+                    dropdown.style.display = 'none';
+                    filterCards(name);
+                    document.querySelector('.section-3').scrollIntoView({ behavior: 'smooth' });
+                };
+                dropdown.appendChild(item);
+            });
+            dropdown.style.display = 'block';
+        } else {
+            dropdown.style.display = 'none';
+        }
+    });
+
+    btn.onclick = () => {
+        dropdown.style.display = 'none';
+        filterCards(input.value);
+        document.querySelector('.section-3').scrollIntoView({ behavior: 'smooth' });
+    };
+
+    input.onkeydown = (e) => {
+        if (e.key === 'Enter') btn.onclick();
+    };
+
+    document.addEventListener('click', (e) => {
+        if (!searchBox.contains(e.target)) dropdown.style.display = 'none';
+    });
+
+    document.querySelectorAll('.category-btn').forEach(label => {
+        label.addEventListener('click', () => {
+            input.value = '';
+            dropdown.style.display = 'none';
+            cards.forEach(c => c.style.removeProperty('display'));
+            groups.forEach(g => g.style.removeProperty('display'));
+        });
+    });
+
+    const navLinks = document.querySelectorAll('.nav a');
+
+        navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.forEach(item => item.classList.remove('active'));
+            link.classList.add('active');
+            document.getElementById('menu-toggle').checked = false;
+        });
+    });
+
+</script>
+
+
+
 </body>
 
 </html>
