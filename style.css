@@ -22,7 +22,7 @@ a {
     text-decoration: none;
     display: inline-block;
 }
-Hero, section2, section3, section4, card, Icon {
+.hero, section2, section3, section4, card, Icon {
     display: block;
 }
 .header {
